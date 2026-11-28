@@ -28,10 +28,10 @@ Undergraduate Informatics student at **Universitas Sebelas Maret (UNS)** with a 
 
 ### Featured Work
 
-* **Bingilo** — End-to-end bookkeeping and financial ledger application. Covered requirement gathering with clients, frontend architecture, and manual & automated QA.
-* **Narash BUV (UNS)** — Ground Control Station (GCS) and telemetry programming for the Narash BUV team participating in Kontes Robot Terbang Indonesia (KRTI) 2026, working directly alongside tim *Ambalap*.
-* **TapClinic** — Web platform for clinical operations, appointment scheduling, and electronic health records.
-* **HermesBot** — Autonomous agent runtime integrated with Telegram, multi-model fallback orchestration, and local workspace execution.
+* **Bingilo:** End-to-end bookkeeping and financial ledger application. Covered requirement gathering with clients, frontend architecture, and manual & automated QA.
+* **Narash BUV (UNS):** Ground Control Station (GCS) and telemetry programming for the Narash BUV team participating in Kontes Robot Terbang Indonesia (KRTI) 2026, working directly alongside team *Ambalap*.
+* **TapClinic:** Web platform for clinical operations, appointment scheduling, and electronic health records.
+* **HermesBot:** Autonomous agent runtime integrated with Telegram, multi-model fallback orchestration, and local workspace execution.
 
 ---
 
