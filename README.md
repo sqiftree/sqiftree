@@ -57,3 +57,5 @@ Undergraduate Informatics student at **Universitas Sebelas Maret (UNS)** with a 
   <img src="assets/github-stats.svg" height="155" alt="GitHub Stats" />
   <img src="assets/top-langs.svg" height="155" alt="Top Languages" />
 </div>
+
+<img src="assets/activity-snake.svg" width="100%" alt="Contribution snake" />
