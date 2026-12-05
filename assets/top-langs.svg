@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="195" viewBox="0 0 340 195" role="img" aria-label="Most used languages of sqiftree" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+<rect width="340" height="195" rx="8" fill="#0d1117"/>
+<text x="22" y="31" fill="#c9d1d9" font-size="14" font-weight="600">Most Used Languages</text>
+<text x="318" y="31" fill="#6e7681" font-size="9" text-anchor="end">no notebooks</text>
+<circle cx="24" cy="56" r="4" fill="#3572A5"/>
+<text x="38" y="60" fill="#c9d1d9" font-size="12">Python</text>
+<text x="318" y="60" fill="#8b949e" font-size="12" text-anchor="end">50.42%</text>
+<circle cx="24" cy="78" r="4" fill="#3178c6"/>
+<text x="38" y="82" fill="#c9d1d9" font-size="12">TypeScript</text>
+<text x="318" y="82" fill="#8b949e" font-size="12" text-anchor="end">18.73%</text>
+<circle cx="24" cy="100" r="4" fill="#A97BFF"/>
+<text x="38" y="104" fill="#c9d1d9" font-size="12">Kotlin</text>
+<text x="318" y="104" fill="#8b949e" font-size="12" text-anchor="end">15.43%</text>
+<circle cx="24" cy="122" r="4" fill="#663399"/>
+<text x="38" y="126" fill="#c9d1d9" font-size="12">CSS</text>
+<text x="318" y="126" fill="#8b949e" font-size="12" text-anchor="end">3.59%</text>
+<circle cx="24" cy="144" r="4" fill="#f1e05a"/>
+<text x="38" y="148" fill="#c9d1d9" font-size="12">JavaScript</text>
+<text x="318" y="148" fill="#8b949e" font-size="12" text-anchor="end">3.18%</text>
+<circle cx="24" cy="166" r="4" fill="#e34c26"/>
+<text x="38" y="170" fill="#c9d1d9" font-size="12">HTML</text>
+<text x="318" y="170" fill="#8b949e" font-size="12" text-anchor="end">3.02%</text>
+<text x="318" y="183" fill="#6e7681" font-size="9" text-anchor="end">14 languages tracked</text>
+</svg>

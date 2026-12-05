@@ -54,6 +54,6 @@ Undergraduate Informatics student at **Universitas Sebelas Maret (UNS)** with a 
 ### Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sqiftree&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" height="155" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sqiftree&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" height="155" alt="Top Languages" />
+  <img src="assets/github-stats.svg" height="155" alt="GitHub Stats" />
+  <img src="assets/top-langs.svg" height="155" alt="Top Languages" />
 </div>
